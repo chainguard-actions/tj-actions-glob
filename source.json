@@ -4,8 +4,13 @@
   "version": "v22.0.2",
   "commit_sha": "2deae40528141fc53131606d56b4e4ce2a486b29",
   "url": "https://github.com/tj-actions/glob",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/tj-actions/glob/v22.0.2/sha256-68c2d37b3ebf967d636ef53a9ac5ff3cf068a1d5168fe9eac2918673102fb237.tar.gz",
+    "sha256": "68c2d37b3ebf967d636ef53a9ac5ff3cf068a1d5168fe9eac2918673102fb237",
+    "size_bytes": 801222
+  }
 }
